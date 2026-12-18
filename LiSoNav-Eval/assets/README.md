@@ -4,6 +4,8 @@
 movable-object assets referenced by that metadata retain their upstream
 licenses and are not covered by the benchmark software license.
 
+The Changing Supporting Surfaces extension uses the same downloads. Its eight HSSD furniture templates, render meshes and collision meshes are included in `movable_supports/` and loaded automatically, including when using `--assets`.
+
 ## HM3D
 
 Obtain HM3D v0.2 through the official Matterport/Habitat access process and

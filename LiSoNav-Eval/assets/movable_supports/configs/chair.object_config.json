@@ -1,0 +1,17 @@
+{
+  "friction_coefficient": 3.0,
+  "join_collision_meshes": false,
+  "collision_asset": "../collision_meshes/6c9aa52e4a417c266107a4738ebaf7a223820b50_cv_decomp.glb",
+  "render_asset": "../meshes/6c9aa52e4a417c266107a4738ebaf7a223820b50/google_16k/textured.glb",
+  "requires_lighting": true,
+  "up": [
+    0.0,
+    1.0,
+    0.0
+  ],
+  "front": [
+    0.0,
+    0.0,
+    -1.0
+  ]
+}

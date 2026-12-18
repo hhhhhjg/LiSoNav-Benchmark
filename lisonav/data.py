@@ -8,8 +8,14 @@ from .types import TaskRequest
 ROOT = Path(__file__).resolve().parents[1]
 
 class Dataset:
-    def __init__(self, root=None, assets=None, reference_images=True):
-        self.root = Path(root or ROOT/'LiSoNav-Eval/lifelong_navigation_sequences/part00').resolve()
+    def __init__(self, root=None, assets=None, reference_images=True, *, variant=None):
+        folders = {'original': 'lifelong_navigation_sequences',
+                   'extension': 'changing_supporting_surfaces'}
+        if variant is not None and (variant not in folders or root is not None):
+            raise ValueError('Choose either a dataset path or a variant (original, extension)')
+        if root is None:
+            root = ROOT/'LiSoNav-Eval'/folders[variant or 'original']/'part00'
+        self.root = Path(root).resolve()
         self.assets = Path(assets or ROOT/'LiSoNav-Eval/assets/data').resolve()
         self.reference_images = reference_images
         self._surface_descriptions = {}

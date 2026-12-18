@@ -25,7 +25,10 @@ def save_json(path, value):
 
 def main():
     p = argparse.ArgumentParser(description='LiSoNav agent independent evaluation')
-    p.add_argument('--dataset')
+    source = p.add_mutually_exclusive_group()
+    source.add_argument('--dataset',help='Explicit path to a dataset part')
+    source.add_argument('--dataset-variant',choices=['original','extension'],
+                        help='Select the built-in part00 (default: original)')
     p.add_argument('--assets')
     p.add_argument('--backend',choices=['mock','habitat'],default='habitat')
     p.add_argument('--agent',default='agents.mock_agent:MockAgent')
@@ -43,7 +46,7 @@ def main():
     for name in ['limit_sequences','limit_tasks']:
         if getattr(args,name) is not None and getattr(args,name)<=0:
             p.error(f'--{name.replace("_","-")} must be positive')
-    dataset = Dataset(args.dataset,args.assets,not args.no_reference_images)
+    dataset = Dataset(args.dataset,args.assets,not args.no_reference_images,variant=args.dataset_variant)
     config = BenchmarkConfig(path_budget_m=args.path_budget_m,path_budget_multiplier=args.path_budget_multiplier,
         max_actions=args.max_actions,width=args.width,height=args.height,gpu_device_id=args.gpu_device_id)
     module, cls = args.agent.split(':')

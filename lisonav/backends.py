@@ -91,6 +91,11 @@ class HabitatSimulator:
         if not configs.exists():
             raise FileNotFoundError(f'Object templates missing: {configs}')
         self.templates.load_configs(str(configs))
+        if any(ep.mid_object_states for ep in sequence.episodes):
+            supports = Path(__file__).resolve().parents[1]/'LiSoNav-Eval/assets/movable_supports/configs'
+            if not supports.is_dir():
+                raise FileNotFoundError(f'Movable support templates missing: {supports}')
+            self.templates.load_configs(str(supports))
         for handle in sorted(self.templates.get_file_template_handles()):
             key = Path(handle).name.split('.')[0]
             self.templates.register_template(self.templates.get_template_by_handle(handle),key)
@@ -113,6 +118,8 @@ class HabitatSimulator:
             self.objects.remove_object_by_id(object_id)
         self.object_ids = []
         layout = json.loads(episode.scene_config_path.read_text())
+        # Supports already occur in the layout. Keep them static until the next layout.
+        support_ids = {int(x['semantic_id']) for x in episode.mid_object_states}
         for item in layout['objects']:
             sid = int(item['semantic_id'])
             handle = layout['id_handle_mapping'][str(sid)]
@@ -128,7 +135,8 @@ class HabitatSimulator:
             obj.translation = mn.Vector3(*item['translation'])
             rot = item.get('rotation',[0,0,0,1])
             obj.rotation = mn.Quaternion(mn.Vector3(*rot[:3]), rot[3])
-            obj.motion_type = self.hs.physics.MotionType.KINEMATIC
+            motion = self.hs.physics.MotionType
+            obj.motion_type = motion.STATIC if sid in support_ids else motion.KINEMATIC
         if not self.sim.recompute_navmesh(self.pathfinder,self._navmesh_settings()):
             raise RuntimeError(f'Cannot rebuild navmesh for {episode.scene_config_path}')
         state = self.hs.AgentState()

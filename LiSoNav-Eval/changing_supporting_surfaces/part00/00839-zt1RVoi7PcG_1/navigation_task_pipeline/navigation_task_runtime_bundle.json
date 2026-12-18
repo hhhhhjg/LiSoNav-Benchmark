@@ -1,0 +1,1228 @@
+{
+  "task_data": {
+    "episodes": [
+      {
+        "episode_id": 0,
+        "scene_id": "hm3d/val/00839-zt1RVoi7PcG/zt1RVoi7PcG.basis.glb",
+        "scene_dataset_config": "hm3d/val/hm3d_annotated_val_basis.scene_dataset_config.json",
+        "tasks": [
+          [
+            "021_toy",
+            "object",
+            "zt1RVoi7PcG.basis.glb_episode00_021_toy"
+          ],
+          [
+            "012_plate",
+            "object",
+            "zt1RVoi7PcG.basis.glb_episode00_012_plate"
+          ],
+          [
+            "056_tennis_ball",
+            "object",
+            "zt1RVoi7PcG.basis.glb_episode01_056_tennis_ball"
+          ],
+          [
+            "002_master_chef_can",
+            "object",
+            "zt1RVoi7PcG.basis.glb_episode01_002_master_chef_can"
+          ],
+          [
+            "040_large_marker",
+            "object",
+            "zt1RVoi7PcG.basis.glb_episode01_040_large_marker"
+          ],
+          [
+            "073-b_lego_duplo",
+            "object",
+            "zt1RVoi7PcG.basis.glb_episode02_073-b_lego_duplo"
+          ],
+          [
+            "037_scissors",
+            "object",
+            "zt1RVoi7PcG.basis.glb_episode02_037_scissors"
+          ],
+          [
+            "002_master_chef_can",
+            "object",
+            "zt1RVoi7PcG.basis.glb_episode02_002_master_chef_can"
+          ],
+          [
+            "073-d_lego_duplo",
+            "object",
+            "zt1RVoi7PcG.basis.glb_episode03_073-d_lego_duplo"
+          ],
+          [
+            "057_racquetball",
+            "object",
+            "zt1RVoi7PcG.basis.glb_episode03_057_racquetball"
+          ]
+        ]
+      }
+    ],
+    "goals": {
+      "zt1RVoi7PcG.basis.glb_episode00_021_toy": [
+        {
+          "object_category": "021_toy",
+          "object_id": "021_toy_1023",
+          "position": [
+            5.4772844314575195,
+            -2.5291266441345215,
+            9.167264938354492
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  5.6891398429870605,
+                  -2.8864307403564453,
+                  9.590456008911133
+                ],
+                "rotation": [
+                  0.0,
+                  0.22999191284179688,
+                  0.0,
+                  0.9731925129890442
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  4.9586710929870605,
+                  -2.8870632648468018,
+                  9.441163063049316
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.5162334442138672,
+                  -0.0,
+                  0.8564478754997253
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  5.378582954406738,
+                  -2.8870632648468018,
+                  9.74422836303711
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.08461395651102066,
+                  -0.0,
+                  0.9964138269424438
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "zt1RVoi7PcG.basis.glb_episode00_012_plate": [
+        {
+          "object_category": "012_plate",
+          "object_id": "012_plate_1012",
+          "position": [
+            -2.6130878925323486,
+            -2.1126186847686768,
+            9.920988082885742
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  -3.050656318664551,
+                  -2.8870632648468018,
+                  9.628616333007812
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.8819204568862915,
+                  -0.0,
+                  0.4713982045650482
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  -2.8911867141723633,
+                  -2.8870632648468018,
+                  10.434085845947266
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.24579530954360962,
+                  -0.0,
+                  0.9693217277526855
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  -3.1634697914123535,
+                  -2.8870632648468018,
+                  9.843935012817383
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.7545353174209595,
+                  -0.0,
+                  0.6562594175338745
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "zt1RVoi7PcG.basis.glb_episode01_056_tennis_ball": [
+        {
+          "object_category": "056_tennis_ball",
+          "object_id": "056_tennis_ball_1050",
+          "position": [
+            -4.549271106719971,
+            -2.141446352005005,
+            -0.4850929081439972
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  -4.714853286743164,
+                  -2.8870632648468018,
+                  -0.36156946420669556
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.4483617842197418,
+                  -0.0,
+                  0.893852174282074
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  -4.416661262512207,
+                  -2.8870632648468018,
+                  -0.20326218008995056
+                ],
+                "rotation": [
+                  0.0,
+                  0.21812959015369415,
+                  0.0,
+                  0.9759198427200317
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  -4.242749214172363,
+                  -2.8870632648468018,
+                  -0.751876950263977
+                ],
+                "rotation": [
+                  0.0,
+                  0.9100877642631531,
+                  0.0,
+                  0.41441553831100464
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "zt1RVoi7PcG.basis.glb_episode01_002_master_chef_can": [
+        {
+          "object_category": "002_master_chef_can",
+          "object_id": "002_master_chef_can_1001",
+          "position": [
+            4.065950870513916,
+            -1.883155107498169,
+            6.72073221206665
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  4.577048301696777,
+                  -2.8870632648468018,
+                  6.249506950378418
+                ],
+                "rotation": [
+                  0.0,
+                  0.9159277677536011,
+                  0.0,
+                  0.40134313702583313
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  4.577048301696777,
+                  -2.8870632648468018,
+                  6.249506950378418
+                ],
+                "rotation": [
+                  0.0,
+                  0.9159277677536011,
+                  0.0,
+                  0.40134313702583313
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  4.150525093078613,
+                  -2.8870632648468018,
+                  5.639525413513184
+                ],
+                "rotation": [
+                  0.0,
+                  0.9992383718490601,
+                  0.0,
+                  0.03902164101600647
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "zt1RVoi7PcG.basis.glb_episode01_040_large_marker": [
+        {
+          "object_category": "040_large_marker",
+          "object_id": "040_large_marker_1037",
+          "position": [
+            5.895735263824463,
+            -2.164623498916626,
+            6.425215244293213
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  5.778199672698975,
+                  -2.8870632648468018,
+                  6.0605244636535645
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.9878739714622498,
+                  -0.0,
+                  0.15525805950164795
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  6.403849124908447,
+                  -2.8870632648468018,
+                  6.705198287963867
+                ],
+                "rotation": [
+                  0.0,
+                  0.5086219906806946,
+                  0.0,
+                  0.8609899282455444
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  6.311697959899902,
+                  -2.8870632648468018,
+                  6.106643199920654
+                ],
+                "rotation": [
+                  0.0,
+                  0.8966692686080933,
+                  0.0,
+                  0.4427010416984558
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "zt1RVoi7PcG.basis.glb_episode02_073-b_lego_duplo": [
+        {
+          "object_category": "073-b_lego_duplo",
+          "object_id": "073-b_lego_duplo_1066",
+          "position": [
+            -4.471846580505371,
+            -2.1404294967651367,
+            2.629223585128784
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  -4.737316608428955,
+                  -2.8870632648468018,
+                  3.0113041400909424
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.2989709973335266,
+                  -0.0,
+                  0.9542621970176697
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  -3.9965615272521973,
+                  -2.8870632648468018,
+                  2.471933126449585
+                ],
+                "rotation": [
+                  0.0,
+                  0.8106113076210022,
+                  0.0,
+                  0.5855845808982849
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  -4.737316608428955,
+                  -2.8870632648468018,
+                  3.0113041400909424
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.2989709973335266,
+                  -0.0,
+                  0.9542621970176697
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "zt1RVoi7PcG.basis.glb_episode02_037_scissors": [
+        {
+          "object_category": "037_scissors",
+          "object_id": "037_scissors_1036",
+          "position": [
+            0.7214462757110596,
+            -2.1782357692718506,
+            1.1449254751205444
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  0.35085171461105347,
+                  -2.8870632648468018,
+                  0.819309413433075
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.911056637763977,
+                  -0.0,
+                  0.41228124499320984
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  0.22563299536705017,
+                  -2.8870632648468018,
+                  1.379259705543518
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.535114586353302,
+                  -0.0,
+                  0.8447794914245605
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  0.19330765306949615,
+                  -2.8870632648468018,
+                  1.0205676555633545
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.783963143825531,
+                  -0.0,
+                  0.620807409286499
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "zt1RVoi7PcG.basis.glb_episode02_002_master_chef_can": [
+        {
+          "object_category": "002_master_chef_can",
+          "object_id": "002_master_chef_can_1001",
+          "position": [
+            4.065950870513916,
+            -1.883155107498169,
+            6.72073221206665
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  4.592429161071777,
+                  -2.8870632648468018,
+                  6.694897174835205
+                ],
+                "rotation": [
+                  0.0,
+                  0.724228024482727,
+                  0.0,
+                  0.68956059217453
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  4.592429161071777,
+                  -2.8870632648468018,
+                  6.694897174835205
+                ],
+                "rotation": [
+                  0.0,
+                  0.724228024482727,
+                  0.0,
+                  0.68956059217453
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  4.062525749206543,
+                  -2.8870632648468018,
+                  5.9100446701049805
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.9999977946281433,
+                  -0.0,
+                  0.002112465212121606
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "zt1RVoi7PcG.basis.glb_episode03_073-d_lego_duplo": [
+        {
+          "object_category": "073-d_lego_duplo",
+          "object_id": "073-d_lego_duplo_1068",
+          "position": [
+            -3.3444406986236572,
+            -2.3377861976623535,
+            0.30904728174209595
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  -3.801772117614746,
+                  -2.8870632648468018,
+                  0.45208626985549927
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.5922378301620483,
+                  -0.0,
+                  0.8057631850242615
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  -2.7844431400299072,
+                  -2.8870632648468018,
+                  0.25487542152404785
+                ],
+                "rotation": [
+                  0.0,
+                  0.7403669357299805,
+                  0.0,
+                  0.6722029447555542
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  -3.3719301223754883,
+                  -2.8870632648468018,
+                  -0.26024144887924194
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.9997090101242065,
+                  -0.0,
+                  0.024122579023241997
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "zt1RVoi7PcG.basis.glb_episode03_057_racquetball": [
+        {
+          "object_category": "057_racquetball",
+          "object_id": "057_racquetball_1051",
+          "position": [
+            2.443242073059082,
+            -2.5222957134246826,
+            9.780083656311035
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  2.4992148876190186,
+                  -2.8870632648468018,
+                  9.233043670654297
+                ],
+                "rotation": [
+                  0.0,
+                  0.9987006783485413,
+                  0.0,
+                  0.05096020549535751
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  2.173248529434204,
+                  -2.8870632648468018,
+                  10.832306861877441
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.12525740265846252,
+                  -0.0,
+                  0.9921242594718933
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  3.4409875869750977,
+                  -2.8870632648468018,
+                  9.89070987701416
+                ],
+                "rotation": [
+                  0.0,
+                  0.6670079231262207,
+                  0.0,
+                  0.7450506091117859
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "metadata": {
+      "episode_summaries": [
+        {
+          "episode_index": 0,
+          "start_target_index": 0,
+          "end_target_index": 1
+        },
+        {
+          "episode_index": 1,
+          "start_target_index": 2,
+          "end_target_index": 4
+        },
+        {
+          "episode_index": 2,
+          "start_target_index": 5,
+          "end_target_index": 7
+        },
+        {
+          "episode_index": 3,
+          "start_target_index": 8,
+          "end_target_index": 9
+        }
+      ],
+      "episode_start_agent_states": [
+        {
+          "episode_index": 0,
+          "agent_state": {
+            "position": [
+              -0.5338641405105591,
+              -2.883850574493408,
+              10.229001998901367
+            ],
+            "rotation": [
+              0.0,
+              0.15625597536563873,
+              0.0,
+              0.9877166152000427
+            ]
+          }
+        },
+        {
+          "episode_index": 1,
+          "agent_state": {
+            "position": [
+              -0.6815274953842163,
+              -2.8870632648468018,
+              2.9008631706237793
+            ],
+            "rotation": [
+              -0.0,
+              -0.7451395988464355,
+              -0.0,
+              0.6669085621833801
+            ]
+          }
+        },
+        {
+          "episode_index": 2,
+          "agent_state": {
+            "position": [
+              7.042428493499756,
+              -2.8870632648468018,
+              8.268430709838867
+            ],
+            "rotation": [
+              -0.0,
+              -0.9997957944869995,
+              -0.0,
+              0.02020719088613987
+            ]
+          }
+        },
+        {
+          "episode_index": 3,
+          "agent_state": {
+            "position": [
+              6.932193756103516,
+              -2.8870632648468018,
+              10.579833984375
+            ],
+            "rotation": [
+              0.0,
+              0.8781993985176086,
+              0.0,
+              0.4782947301864624
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "episode_scene_configs": [
+    {
+      "stage": "after_episode",
+      "episode_index": 0,
+      "scene_config_path": "navigation_task_pipeline/episode_scene_configs/episode_00_scene_config.json"
+    },
+    {
+      "stage": "after_episode",
+      "episode_index": 1,
+      "scene_config_path": "navigation_task_pipeline/episode_scene_configs/episode_01_scene_config.json"
+    },
+    {
+      "stage": "after_episode",
+      "episode_index": 2,
+      "scene_config_path": "navigation_task_pipeline/episode_scene_configs/episode_02_scene_config.json"
+    },
+    {
+      "stage": "after_episode",
+      "episode_index": 3,
+      "scene_config_path": "navigation_task_pipeline/episode_scene_configs/episode_03_scene_config.json"
+    }
+  ],
+  "episode_mid_object_states": [
+    {
+      "stage": "initial",
+      "episode_index": null,
+      "requested_count": 0,
+      "placed_count": 0,
+      "placement_succeeded": true,
+      "mid_objects": [
+        {
+          "object_id": 1,
+          "semantic_id": 5001,
+          "object_handle": "chair",
+          "translation": [
+            -0.8223178386688232,
+            -2.5127005577087402,
+            10.528857231140137
+          ],
+          "rotation": [
+            0.020702160894870758,
+            0.10556912422180176,
+            0.03338633477687836,
+            0.9936357140541077
+          ],
+          "mid_uid": "mid_00",
+          "supported_objects": [
+            5,
+            6
+          ]
+        },
+        {
+          "object_id": 2,
+          "semantic_id": 5003,
+          "object_handle": "office_chair",
+          "translation": [
+            5.410401344299316,
+            -2.6107709407806396,
+            9.293139457702637
+          ],
+          "rotation": [
+            0.004177433904260397,
+            0.0009827493922784925,
+            0.0010646498994901776,
+            0.9999902248382568
+          ],
+          "mid_uid": "mid_01",
+          "supported_objects": [
+            7,
+            29
+          ]
+        },
+        {
+          "object_id": 3,
+          "semantic_id": 5005,
+          "object_handle": "sofa_chair",
+          "translation": [
+            -0.0061922091990709305,
+            -2.7821638584136963,
+            4.9663004875183105
+          ],
+          "rotation": [
+            0.0005980199202895164,
+            0.0,
+            0.0,
+            0.9999998211860657
+          ],
+          "mid_uid": "mid_02",
+          "supported_objects": [
+            8,
+            32
+          ]
+        },
+        {
+          "object_id": 4,
+          "semantic_id": 5006,
+          "object_handle": "stool",
+          "translation": [
+            -1.8380277156829834,
+            -2.6971309185028076,
+            0.07250571250915527
+          ],
+          "rotation": [
+            -0.0017979709664359689,
+            0.0001289560314035043,
+            0.00045578170102089643,
+            0.9999982714653015
+          ],
+          "mid_uid": "mid_03",
+          "supported_objects": [
+            9,
+            10
+          ]
+        }
+      ],
+      "retry_count": 0
+    },
+    {
+      "stage": "cycle_mid_objects",
+      "episode_index": 0,
+      "requested_count": 4,
+      "placed_count": 4,
+      "placement_succeeded": true,
+      "mid_objects": [
+        {
+          "object_id": 1,
+          "semantic_id": 5001,
+          "object_handle": "chair",
+          "translation": [
+            -0.8223178386688232,
+            -2.5127005577087402,
+            10.528857231140137
+          ],
+          "rotation": [
+            0.020702160894870758,
+            0.10556912422180176,
+            0.03338633477687836,
+            0.9936357140541077
+          ],
+          "mid_uid": "mid_00",
+          "supported_objects": [
+            5,
+            6
+          ]
+        },
+        {
+          "object_id": 2,
+          "semantic_id": 5003,
+          "object_handle": "office_chair",
+          "translation": [
+            5.410401344299316,
+            -2.6107709407806396,
+            9.293139457702637
+          ],
+          "rotation": [
+            0.004177433904260397,
+            0.0009827493922784925,
+            0.0010646498994901776,
+            0.9999902248382568
+          ],
+          "mid_uid": "mid_01",
+          "supported_objects": [
+            7,
+            29
+          ]
+        },
+        {
+          "object_id": 3,
+          "semantic_id": 5005,
+          "object_handle": "sofa_chair",
+          "translation": [
+            -0.0061922091990709305,
+            -2.7821638584136963,
+            4.9663004875183105
+          ],
+          "rotation": [
+            0.0005980199202895164,
+            0.0,
+            0.0,
+            0.9999998211860657
+          ],
+          "mid_uid": "mid_02",
+          "supported_objects": [
+            8,
+            32
+          ]
+        },
+        {
+          "object_id": 4,
+          "semantic_id": 5006,
+          "object_handle": "stool",
+          "translation": [
+            -1.8380277156829834,
+            -2.6971309185028076,
+            0.07250571250915527
+          ],
+          "rotation": [
+            -0.0017979709664359689,
+            0.0001289560314035043,
+            0.00045578170102089643,
+            0.9999982714653015
+          ],
+          "mid_uid": "mid_03",
+          "supported_objects": [
+            9,
+            10
+          ]
+        }
+      ],
+      "retry_count": 0,
+      "cleared_previous_episode_mid_count": 0
+    },
+    {
+      "stage": "cycle_mid_objects",
+      "episode_index": 1,
+      "requested_count": 4,
+      "placed_count": 4,
+      "placement_succeeded": true,
+      "mid_objects": [
+        {
+          "object_id": 1,
+          "semantic_id": 5001,
+          "object_handle": "chair",
+          "translation": [
+            -0.8223178386688232,
+            -2.5127005577087402,
+            10.528857231140137
+          ],
+          "rotation": [
+            0.020702160894870758,
+            0.10556912422180176,
+            0.03338633477687836,
+            0.9936357140541077
+          ],
+          "mid_uid": "mid_00",
+          "supported_objects": [
+            5,
+            6
+          ]
+        },
+        {
+          "object_id": 2,
+          "semantic_id": 5003,
+          "object_handle": "office_chair",
+          "translation": [
+            5.410401344299316,
+            -2.6107709407806396,
+            9.293139457702637
+          ],
+          "rotation": [
+            0.004177433904260397,
+            0.0009827493922784925,
+            0.0010646498994901776,
+            0.9999902248382568
+          ],
+          "mid_uid": "mid_01",
+          "supported_objects": [
+            7
+          ]
+        },
+        {
+          "object_id": 3,
+          "semantic_id": 5005,
+          "object_handle": "sofa_chair",
+          "translation": [
+            -0.0061922091990709305,
+            -2.7821638584136963,
+            4.9663004875183105
+          ],
+          "rotation": [
+            0.0005980199202895164,
+            0.0,
+            0.0,
+            0.9999998211860657
+          ],
+          "mid_uid": "mid_02",
+          "supported_objects": [
+            8,
+            32
+          ]
+        },
+        {
+          "object_id": 4,
+          "semantic_id": 5006,
+          "object_handle": "stool",
+          "translation": [
+            -1.8380277156829834,
+            -2.6971309185028076,
+            0.07250571250915527
+          ],
+          "rotation": [
+            -0.0017979709664359689,
+            0.0001289560314035043,
+            0.00045578170102089643,
+            0.9999982714653015
+          ],
+          "mid_uid": "mid_03",
+          "supported_objects": [
+            9,
+            10
+          ]
+        }
+      ],
+      "retry_count": 0,
+      "cleared_previous_episode_mid_count": 0
+    },
+    {
+      "stage": "cycle_mid_objects",
+      "episode_index": 2,
+      "requested_count": 4,
+      "placed_count": 4,
+      "placement_succeeded": true,
+      "mid_objects": [
+        {
+          "object_id": 1,
+          "semantic_id": 5001,
+          "object_handle": "chair",
+          "translation": [
+            -0.8223178386688232,
+            -2.5127005577087402,
+            10.528857231140137
+          ],
+          "rotation": [
+            0.020702160894870758,
+            0.10556912422180176,
+            0.03338633477687836,
+            0.9936357140541077
+          ],
+          "mid_uid": "mid_00",
+          "supported_objects": [
+            5,
+            6
+          ]
+        },
+        {
+          "object_id": 2,
+          "semantic_id": 5003,
+          "object_handle": "office_chair",
+          "translation": [
+            5.410401344299316,
+            -2.6107709407806396,
+            9.293139457702637
+          ],
+          "rotation": [
+            0.004177433904260397,
+            0.0009827493922784925,
+            0.0010646498994901776,
+            0.9999902248382568
+          ],
+          "mid_uid": "mid_01",
+          "supported_objects": [
+            7
+          ]
+        },
+        {
+          "object_id": 3,
+          "semantic_id": 5005,
+          "object_handle": "sofa_chair",
+          "translation": [
+            -0.0061922091990709305,
+            -2.7821638584136963,
+            4.9663004875183105
+          ],
+          "rotation": [
+            0.0005980199202895164,
+            0.0,
+            0.0,
+            0.9999998211860657
+          ],
+          "mid_uid": "mid_02",
+          "supported_objects": [
+            32
+          ]
+        },
+        {
+          "object_id": 4,
+          "semantic_id": 5006,
+          "object_handle": "stool",
+          "translation": [
+            -1.8380277156829834,
+            -2.6971309185028076,
+            0.07250571250915527
+          ],
+          "rotation": [
+            -0.0017979709664359689,
+            0.0001289560314035043,
+            0.00045578170102089643,
+            0.9999982714653015
+          ],
+          "mid_uid": "mid_03",
+          "supported_objects": [
+            9,
+            10
+          ]
+        }
+      ],
+      "retry_count": 0,
+      "cleared_previous_episode_mid_count": 0
+    },
+    {
+      "stage": "cycle_mid_objects",
+      "episode_index": 3,
+      "requested_count": 4,
+      "placed_count": 4,
+      "placement_succeeded": true,
+      "mid_objects": [
+        {
+          "object_id": 1,
+          "semantic_id": 5001,
+          "object_handle": "chair",
+          "translation": [
+            -0.8223178386688232,
+            -2.5127005577087402,
+            10.528857231140137
+          ],
+          "rotation": [
+            0.020702160894870758,
+            0.10556912422180176,
+            0.03338633477687836,
+            0.9936357140541077
+          ],
+          "mid_uid": "mid_00",
+          "supported_objects": [
+            5,
+            6
+          ]
+        },
+        {
+          "object_id": 2,
+          "semantic_id": 5003,
+          "object_handle": "office_chair",
+          "translation": [
+            5.410401344299316,
+            -2.6107709407806396,
+            9.293139457702637
+          ],
+          "rotation": [
+            0.004177433904260397,
+            0.0009827493922784925,
+            0.0010646498994901776,
+            0.9999902248382568
+          ],
+          "mid_uid": "mid_01",
+          "supported_objects": [
+            7
+          ]
+        },
+        {
+          "object_id": 3,
+          "semantic_id": 5005,
+          "object_handle": "sofa_chair",
+          "translation": [
+            -0.0061922091990709305,
+            -2.7821638584136963,
+            4.9663004875183105
+          ],
+          "rotation": [
+            0.0005980199202895164,
+            0.0,
+            0.0,
+            0.9999998211860657
+          ],
+          "mid_uid": "mid_02",
+          "supported_objects": [
+            32
+          ]
+        },
+        {
+          "object_id": 41,
+          "semantic_id": 5006,
+          "object_handle": "stool",
+          "translation": [
+            -3.4323697090148926,
+            -2.6963977813720703,
+            0.21632800996303558
+          ],
+          "rotation": [
+            -0.0018543676706030965,
+            3.837533949990757e-05,
+            0.0001300554722547531,
+            0.9999982714653015
+          ],
+          "mid_uid": "mid_03",
+          "supported_objects": [
+            9,
+            10
+          ]
+        }
+      ],
+      "retry_count": 0,
+      "cleared_previous_episode_mid_count": 0
+    }
+  ]
+}

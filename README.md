@@ -47,7 +47,7 @@ See [the asset README](LiSoNav-Eval/assets/README.md) for more information about
 
 ## Dataset parts
 
-The annotations are organized into five parts, `LiSoNav-Eval/lifelong_navigation_sequences/part00` through `part04`, totaling **145 sequences, 500 layouts, and 1,199 navigation tasks**. The runner uses `part00` by default. Scene and movable-object assets are obtained separately as described above.
+The original annotations are organized into five parts, `LiSoNav-Eval/lifelong_navigation_sequences/part00` through `part04`, totaling **145 sequences, 500 layouts, and 1,199 navigation tasks**. The runner uses `part00` by default. Scene and movable-object assets are obtained separately as described above.
 
 ## Run the mock agent
 
@@ -59,6 +59,14 @@ python -m lisonav.run \
   --no-reference-images \
   --limit-tasks 2 \
   --output results/mock_example
+```
+
+The **Changing Supporting Surfaces** extension contains 28 sequences, 95 layouts, and 226 navigation tasks in `LiSoNav-Eval/changing_supporting_surfaces/part00`. Furniture can move between layouts, including with objects it supports. The eight furniture models are included in the repository. Use the same HM3D and YCB/HSSD downloads as for the original benchmark.
+
+Select `--dataset-variant extension` to run the extension. Omitting the option or using `--dataset-variant original` selects the original part00. Use `--dataset` alone for an explicit path.
+
+```bash
+python -m lisonav.run --dataset-variant extension --backend habitat --gpu-device-id 0 --output results/extension
 ```
 
 The mock backend uses the dataset's task annotations and synthetic observations to exercise the evaluation interface. The mock agent serves as an example for integrating another method. Once Habitat and the assets are available, the same agent can run in real scenes:

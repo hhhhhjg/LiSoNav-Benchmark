@@ -1,0 +1,812 @@
+{
+  "task_data": {
+    "episodes": [
+      {
+        "episode_id": 0,
+        "scene_id": "hm3d/val/00871-VBzV5z6i1WS/VBzV5z6i1WS.basis.glb",
+        "scene_dataset_config": "hm3d/val/hm3d_annotated_val_basis.scene_dataset_config.json",
+        "tasks": [
+          [
+            "025_mug",
+            "object",
+            "VBzV5z6i1WS.basis.glb_episode00_025_mug"
+          ],
+          [
+            "065-a_cups",
+            "object",
+            "VBzV5z6i1WS.basis.glb_episode00_065-a_cups"
+          ],
+          [
+            "019_pitcher_base",
+            "object",
+            "VBzV5z6i1WS.basis.glb_episode00_019_pitcher_base"
+          ],
+          [
+            "091_calendar",
+            "object",
+            "VBzV5z6i1WS.basis.glb_episode01_091_calendar"
+          ],
+          [
+            "009_gelatin_box",
+            "object",
+            "VBzV5z6i1WS.basis.glb_episode01_009_gelatin_box"
+          ],
+          [
+            "073-b_lego_duplo",
+            "object",
+            "VBzV5z6i1WS.basis.glb_episode02_073-b_lego_duplo"
+          ],
+          [
+            "065-a_cups",
+            "object",
+            "VBzV5z6i1WS.basis.glb_episode02_065-a_cups"
+          ],
+          [
+            "079_newspaper",
+            "object",
+            "VBzV5z6i1WS.basis.glb_episode02_079_newspaper"
+          ]
+        ]
+      }
+    ],
+    "goals": {
+      "VBzV5z6i1WS.basis.glb_episode00_025_mug": [
+        {
+          "object_category": "025_mug",
+          "object_id": "025_mug_1025",
+          "position": [
+            -7.590757846832275,
+            1.2731904983520508,
+            -4.957171440124512
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  -7.563769340515137,
+                  0.046541884541511536,
+                  -4.870360374450684
+                ],
+                "rotation": [
+                  0.0,
+                  0.15013788640499115,
+                  0.0,
+                  0.9886650443077087
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  -7.563769340515137,
+                  0.046541884541511536,
+                  -4.870360374450684
+                ],
+                "rotation": [
+                  0.0,
+                  0.15013788640499115,
+                  0.0,
+                  0.9886650443077087
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  -7.563769340515137,
+                  0.046541884541511536,
+                  -4.870360374450684
+                ],
+                "rotation": [
+                  0.0,
+                  0.15013788640499115,
+                  0.0,
+                  0.9886650443077087
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "VBzV5z6i1WS.basis.glb_episode00_065-a_cups": [
+        {
+          "object_category": "065-a_cups",
+          "object_id": "065-a_cups_1054",
+          "position": [
+            5.857758045196533,
+            0.9322054386138916,
+            -10.688913345336914
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  5.733640670776367,
+                  0.04948214441537857,
+                  -10.392091751098633
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.19673745334148407,
+                  -0.0,
+                  0.9804562330245972
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  5.733640670776367,
+                  0.04948214441537857,
+                  -10.392091751098633
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.19673745334148407,
+                  -0.0,
+                  0.9804562330245972
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  5.733640670776367,
+                  0.04948214441537857,
+                  -10.392091751098633
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.19673745334148407,
+                  -0.0,
+                  0.9804562330245972
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "VBzV5z6i1WS.basis.glb_episode00_019_pitcher_base": [
+        {
+          "object_category": "019_pitcher_base",
+          "object_id": "019_pitcher_base_1021",
+          "position": [
+            -8.042940139770508,
+            0.7263184189796448,
+            -2.2238519191741943
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  -7.783103942871094,
+                  0.046541884541511536,
+                  -1.8514723777770996
+                ],
+                "rotation": [
+                  0.0,
+                  0.29992565512657166,
+                  0.0,
+                  0.9539625644683838
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  -7.98901891708374,
+                  0.046541884541511536,
+                  -2.555037260055542
+                ],
+                "rotation": [
+                  0.0,
+                  0.9967456459999084,
+                  0.0,
+                  0.08061077445745468
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  -7.852238655090332,
+                  0.046541884541511536,
+                  -1.8017851114273071
+                ],
+                "rotation": [
+                  0.0,
+                  0.21059778332710266,
+                  0.0,
+                  0.9775727987289429
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "VBzV5z6i1WS.basis.glb_episode01_091_calendar": [
+        {
+          "object_category": "091_calendar",
+          "object_id": "091_calendar_1078",
+          "position": [
+            -2.5958569049835205,
+            0.6240921020507812,
+            1.471866250038147
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  -2.346179723739624,
+                  0.046541884541511536,
+                  1.4519761800765991
+                ],
+                "rotation": [
+                  0.0,
+                  0.7346466779708862,
+                  0.0,
+                  0.6784498691558838
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  -2.3624908924102783,
+                  0.046541884541511536,
+                  0.9796802997589111
+                ],
+                "rotation": [
+                  0.0,
+                  0.9755966663360596,
+                  0.0,
+                  0.2195703089237213
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  -2.346179723739624,
+                  0.046541884541511536,
+                  1.4519761800765991
+                ],
+                "rotation": [
+                  0.0,
+                  0.7346466779708862,
+                  0.0,
+                  0.6784498691558838
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "VBzV5z6i1WS.basis.glb_episode01_009_gelatin_box": [
+        {
+          "object_category": "009_gelatin_box",
+          "object_id": "009_gelatin_box_1007",
+          "position": [
+            7.1083221435546875,
+            0.46666279435157776,
+            -5.728829383850098
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  7.475861072540283,
+                  0.046541884541511536,
+                  -5.824174404144287
+                ],
+                "rotation": [
+                  0.0,
+                  0.7909181714057922,
+                  0.0,
+                  0.6119219064712524
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  6.738226890563965,
+                  0.046541884541511536,
+                  -5.396004676818848
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.4070166051387787,
+                  -0.0,
+                  0.9134207367897034
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  7.077999591827393,
+                  0.046541884541511536,
+                  -6.260833263397217
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.9995948076248169,
+                  -0.0,
+                  0.028463786467909813
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "VBzV5z6i1WS.basis.glb_episode02_073-b_lego_duplo": [
+        {
+          "object_category": "073-b_lego_duplo",
+          "object_id": "073-b_lego_duplo_1066",
+          "position": [
+            2.1603612899780273,
+            0.3498615324497223,
+            0.46842435002326965
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  2.439053773880005,
+                  0.046541884541511536,
+                  0.6806603670120239
+                ],
+                "rotation": [
+                  0.0,
+                  0.4439253509044647,
+                  0.0,
+                  0.8960637450218201
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  1.7258268594741821,
+                  0.046541884541511536,
+                  0.21061140298843384
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.8689815998077393,
+                  -0.0,
+                  0.4948444366455078
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  1.827507734298706,
+                  0.14134719967842102,
+                  0.8399695754051208
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.35719433426856995,
+                  -0.0,
+                  0.9340301156044006
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "VBzV5z6i1WS.basis.glb_episode02_065-a_cups": [
+        {
+          "object_category": "065-a_cups",
+          "object_id": "065-a_cups_1054",
+          "position": [
+            5.857758045196533,
+            0.9322054386138916,
+            -10.688913345336914
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  6.062034606933594,
+                  0.1022220104932785,
+                  -10.581329345703125
+                ],
+                "rotation": [
+                  0.0,
+                  0.5167282223701477,
+                  0.0,
+                  0.8561494946479797
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  5.627921104431152,
+                  0.11083411425352097,
+                  -10.498918533325195
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.42594626545906067,
+                  -0.0,
+                  0.9047484397888184
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  6.128602027893066,
+                  0.046541884541511536,
+                  -10.389625549316406
+                ],
+                "rotation": [
+                  0.0,
+                  0.3595399260520935,
+                  0.0,
+                  0.9331297278404236
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "VBzV5z6i1WS.basis.glb_episode02_079_newspaper": [
+        {
+          "object_category": "079_newspaper",
+          "object_id": "079_newspaper_1075",
+          "position": [
+            8.429381370544434,
+            0.9311346411705017,
+            -10.405553817749023
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  8.468914031982422,
+                  0.046541884541511536,
+                  -10.970070838928223
+                ],
+                "rotation": [
+                  0.0,
+                  0.9993890523910522,
+                  0.0,
+                  0.03495039790868759
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  8.468914031982422,
+                  0.046541884541511536,
+                  -10.970070838928223
+                ],
+                "rotation": [
+                  0.0,
+                  0.9993890523910522,
+                  0.0,
+                  0.03495039790868759
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  8.285441398620605,
+                  0.046541884541511536,
+                  -10.978299140930176
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.9924317598342896,
+                  -0.0,
+                  0.12279763072729111
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "metadata": {
+      "episode_summaries": [
+        {
+          "episode_index": 0,
+          "start_target_index": 0,
+          "end_target_index": 2
+        },
+        {
+          "episode_index": 1,
+          "start_target_index": 3,
+          "end_target_index": 4
+        },
+        {
+          "episode_index": 2,
+          "start_target_index": 5,
+          "end_target_index": 7
+        }
+      ],
+      "episode_start_agent_states": [
+        {
+          "episode_index": 0,
+          "agent_state": {
+            "position": [
+              0.040898218750953674,
+              0.046541884541511536,
+              -0.8980657458305359
+            ],
+            "rotation": [
+              -0.0,
+              -0.8094687461853027,
+              -0.0,
+              0.5871629118919373
+            ]
+          }
+        },
+        {
+          "episode_index": 1,
+          "agent_state": {
+            "position": [
+              0.7085229158401489,
+              0.046541884541511536,
+              -3.434279203414917
+            ],
+            "rotation": [
+              -0.0,
+              -0.9987176656723022,
+              -0.0,
+              0.05062662810087204
+            ]
+          }
+        },
+        {
+          "episode_index": 2,
+          "agent_state": {
+            "position": [
+              2.7668375968933105,
+              0.07788433134555817,
+              1.2977674007415771
+            ],
+            "rotation": [
+              -0.0,
+              -0.9086513519287109,
+              -0.0,
+              0.41755568981170654
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "episode_scene_configs": [
+    {
+      "stage": "after_episode",
+      "episode_index": 0,
+      "scene_config_path": "navigation_task_pipeline/episode_scene_configs/episode_00_scene_config.json"
+    },
+    {
+      "stage": "after_episode",
+      "episode_index": 1,
+      "scene_config_path": "navigation_task_pipeline/episode_scene_configs/episode_01_scene_config.json"
+    },
+    {
+      "stage": "after_episode",
+      "episode_index": 2,
+      "scene_config_path": "navigation_task_pipeline/episode_scene_configs/episode_02_scene_config.json"
+    }
+  ],
+  "episode_mid_object_states": [
+    {
+      "stage": "initial",
+      "episode_index": null,
+      "requested_count": 0,
+      "placed_count": 0,
+      "placement_succeeded": true,
+      "mid_objects": [
+        {
+          "object_id": 1,
+          "semantic_id": 5005,
+          "object_handle": "sofa_chair",
+          "translation": [
+            -1.9924676418304443,
+            0.2996276021003723,
+            -0.24846823513507843
+          ],
+          "rotation": [
+            0.0004773215332534164,
+            -0.00042503210715949535,
+            -0.001527522224932909,
+            0.9999986290931702
+          ],
+          "mid_uid": "mid_00",
+          "supported_objects": [
+            3
+          ]
+        },
+        {
+          "object_id": 2,
+          "semantic_id": 5002,
+          "object_handle": "nightstand",
+          "translation": [
+            3.9949257373809814,
+            0.3056947886943817,
+            -4.498204708099365
+          ],
+          "rotation": [
+            0.008894517086446285,
+            -4.713052931037964e-06,
+            0.006256169639527798,
+            0.9999408721923828
+          ],
+          "mid_uid": "mid_01",
+          "supported_objects": [
+            4,
+            5
+          ]
+        }
+      ],
+      "retry_count": 0
+    },
+    {
+      "stage": "cycle_mid_objects",
+      "episode_index": 0,
+      "requested_count": 2,
+      "placed_count": 2,
+      "placement_succeeded": true,
+      "mid_objects": [
+        {
+          "object_id": 1,
+          "semantic_id": 5005,
+          "object_handle": "sofa_chair",
+          "translation": [
+            -1.9924676418304443,
+            0.2996276021003723,
+            -0.24846823513507843
+          ],
+          "rotation": [
+            0.0004773215332534164,
+            -0.00042503210715949535,
+            -0.001527522224932909,
+            0.9999986290931702
+          ],
+          "mid_uid": "mid_00",
+          "supported_objects": [
+            3
+          ]
+        },
+        {
+          "object_id": 2,
+          "semantic_id": 5002,
+          "object_handle": "nightstand",
+          "translation": [
+            3.9949257373809814,
+            0.3056947886943817,
+            -4.498204708099365
+          ],
+          "rotation": [
+            0.008894517086446285,
+            -4.713052931037964e-06,
+            0.006256169639527798,
+            0.9999408721923828
+          ],
+          "mid_uid": "mid_01",
+          "supported_objects": [
+            4,
+            5
+          ]
+        }
+      ],
+      "retry_count": 0,
+      "cleared_previous_episode_mid_count": 0
+    },
+    {
+      "stage": "cycle_mid_objects",
+      "episode_index": 1,
+      "requested_count": 2,
+      "placed_count": 2,
+      "placement_succeeded": true,
+      "mid_objects": [
+        {
+          "object_id": 1,
+          "semantic_id": 5005,
+          "object_handle": "sofa_chair",
+          "translation": [
+            -1.9924676418304443,
+            0.2996276021003723,
+            -0.24846823513507843
+          ],
+          "rotation": [
+            0.0004773215332534164,
+            -0.00042503210715949535,
+            -0.001527522224932909,
+            0.9999986290931702
+          ],
+          "mid_uid": "mid_00",
+          "supported_objects": [
+            3
+          ]
+        },
+        {
+          "object_id": 2,
+          "semantic_id": 5002,
+          "object_handle": "nightstand",
+          "translation": [
+            3.9949257373809814,
+            0.3056947886943817,
+            -4.498204708099365
+          ],
+          "rotation": [
+            0.008894517086446285,
+            -4.713052931037964e-06,
+            0.006256169639527798,
+            0.9999408721923828
+          ],
+          "mid_uid": "mid_01",
+          "supported_objects": [
+            4
+          ]
+        }
+      ],
+      "retry_count": 0,
+      "cleared_previous_episode_mid_count": 0
+    },
+    {
+      "stage": "cycle_mid_objects",
+      "episode_index": 2,
+      "requested_count": 2,
+      "placed_count": 2,
+      "placement_succeeded": true,
+      "mid_objects": [
+        {
+          "object_id": 36,
+          "semantic_id": 5005,
+          "object_handle": "sofa_chair",
+          "translation": [
+            2.0242714881896973,
+            0.27392011880874634,
+            0.5557977557182312
+          ],
+          "rotation": [
+            0.000913490483071655,
+            0.0,
+            0.0,
+            0.9999995827674866
+          ],
+          "mid_uid": "mid_00",
+          "supported_objects": [
+            3
+          ]
+        },
+        {
+          "object_id": 2,
+          "semantic_id": 5002,
+          "object_handle": "nightstand",
+          "translation": [
+            3.9949257373809814,
+            0.3056947886943817,
+            -4.498204708099365
+          ],
+          "rotation": [
+            0.008894517086446285,
+            -4.713052931037964e-06,
+            0.006256169639527798,
+            0.9999408721923828
+          ],
+          "mid_uid": "mid_01",
+          "supported_objects": [
+            4
+          ]
+        }
+      ],
+      "retry_count": 0,
+      "cleared_previous_episode_mid_count": 0
+    }
+  ]
+}

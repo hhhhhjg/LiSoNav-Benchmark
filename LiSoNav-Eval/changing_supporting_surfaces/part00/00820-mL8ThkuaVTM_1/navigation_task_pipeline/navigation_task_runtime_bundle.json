@@ -1,0 +1,734 @@
+{
+  "task_data": {
+    "episodes": [
+      {
+        "episode_id": 0,
+        "scene_id": "hm3d/val/00820-mL8ThkuaVTM/mL8ThkuaVTM.basis.glb",
+        "scene_dataset_config": "hm3d/val/hm3d_annotated_val_basis.scene_dataset_config.json",
+        "tasks": [
+          [
+            "032_knife",
+            "object",
+            "mL8ThkuaVTM.basis.glb_episode00_032_knife"
+          ],
+          [
+            "073-e_lego_duplo",
+            "object",
+            "mL8ThkuaVTM.basis.glb_episode00_073-e_lego_duplo"
+          ],
+          [
+            "079_newspaper",
+            "object",
+            "mL8ThkuaVTM.basis.glb_episode00_079_newspaper"
+          ],
+          [
+            "021_toy",
+            "object",
+            "mL8ThkuaVTM.basis.glb_episode01_021_toy"
+          ],
+          [
+            "030_fork",
+            "object",
+            "mL8ThkuaVTM.basis.glb_episode01_030_fork"
+          ],
+          [
+            "077_rubiks_cube",
+            "object",
+            "mL8ThkuaVTM.basis.glb_episode01_077_rubiks_cube"
+          ],
+          [
+            "021_toy",
+            "object",
+            "mL8ThkuaVTM.basis.glb_episode02_021_toy"
+          ],
+          [
+            "030_fork",
+            "object",
+            "mL8ThkuaVTM.basis.glb_episode02_030_fork"
+          ]
+        ]
+      }
+    ],
+    "goals": {
+      "mL8ThkuaVTM.basis.glb_episode00_032_knife": [
+        {
+          "object_category": "032_knife",
+          "object_id": "032_knife_1031",
+          "position": [
+            5.781622409820557,
+            0.816140353679657,
+            1.9171067476272583
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  5.251358509063721,
+                  0.023992061614990234,
+                  2.234236478805542
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.4933198094367981,
+                  -0.0,
+                  0.8698480129241943
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  5.270784854888916,
+                  0.023992061614990234,
+                  2.3912110328674316
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.3998359739780426,
+                  -0.0,
+                  0.916586697101593
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  5.270784854888916,
+                  0.023992061614990234,
+                  2.3912110328674316
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.3998359739780426,
+                  -0.0,
+                  0.916586697101593
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "mL8ThkuaVTM.basis.glb_episode00_073-e_lego_duplo": [
+        {
+          "object_category": "073-e_lego_duplo",
+          "object_id": "073-e_lego_duplo_1069",
+          "position": [
+            6.442646503448486,
+            0.8298654556274414,
+            1.8459522724151611
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  6.867387294769287,
+                  0.0440080463886261,
+                  2.007061004638672
+                ],
+                "rotation": [
+                  0.0,
+                  0.5680428743362427,
+                  0.0,
+                  0.8229989409446716
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  6.837115287780762,
+                  0.04406805336475372,
+                  1.4692046642303467
+                ],
+                "rotation": [
+                  0.0,
+                  0.9194227457046509,
+                  0.0,
+                  0.3932706415653229
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  6.865899562835693,
+                  0.08442933857440948,
+                  1.700826644897461
+                ],
+                "rotation": [
+                  0.0,
+                  0.8137397766113281,
+                  0.0,
+                  0.5812293291091919
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "mL8ThkuaVTM.basis.glb_episode00_079_newspaper": [
+        {
+          "object_category": "079_newspaper",
+          "object_id": "079_newspaper_1075",
+          "position": [
+            6.944812297821045,
+            0.0796312615275383,
+            -1.0118749141693115
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  6.685290336608887,
+                  0.22399210929870605,
+                  -1.2392176389694214
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.9107505083084106,
+                  -0.0,
+                  0.4129570424556732
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  7.092119216918945,
+                  0.22399210929870605,
+                  -1.3899375200271606
+                ],
+                "rotation": [
+                  0.0,
+                  0.9827942848205566,
+                  0.0,
+                  0.1847035139799118
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  6.550251007080078,
+                  0.22399210929870605,
+                  -0.9072616696357727
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.6098020076751709,
+                  -0.0,
+                  0.7925537824630737
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "mL8ThkuaVTM.basis.glb_episode01_021_toy": [
+        {
+          "object_category": "021_toy",
+          "object_id": "021_toy_1023",
+          "position": [
+            5.009617328643799,
+            0.6517476439476013,
+            -0.5935016870498657
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  4.935253143310547,
+                  0.023992061614990234,
+                  -1.079883337020874
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.9971240758895874,
+                  -0.0,
+                  0.07578614354133606
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  4.988851070404053,
+                  0.023992061614990234,
+                  -0.09201166778802872
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.02069125883281231,
+                  -0.0,
+                  0.9997859001159668
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  5.456247329711914,
+                  0.023992061614990234,
+                  -0.38458365201950073
+                ],
+                "rotation": [
+                  0.0,
+                  0.536794900894165,
+                  0.0,
+                  0.8437128067016602
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "mL8ThkuaVTM.basis.glb_episode01_030_fork": [
+        {
+          "object_category": "030_fork",
+          "object_id": "030_fork_1029",
+          "position": [
+            6.6278581619262695,
+            0.5134385824203491,
+            -1.7297563552856445
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  6.815234661102295,
+                  0.22399210929870605,
+                  -1.2244324684143066
+                ],
+                "rotation": [
+                  0.0,
+                  0.1766125112771988,
+                  0.0,
+                  0.9842804670333862
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  6.517487525939941,
+                  0.22399210929870605,
+                  -2.0718109607696533
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.9878471493721008,
+                  -0.0,
+                  0.15542864799499512
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  6.986973285675049,
+                  0.22399210929870605,
+                  -1.9850993156433105
+                ],
+                "rotation": [
+                  0.0,
+                  0.888673722743988,
+                  0.0,
+                  0.458540141582489
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "mL8ThkuaVTM.basis.glb_episode01_077_rubiks_cube": [
+        {
+          "object_category": "077_rubiks_cube",
+          "object_id": "077_rubiks_cube_1073",
+          "position": [
+            6.430141925811768,
+            0.5284531712532043,
+            -1.3485300540924072
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  6.583856582641602,
+                  0.22399210929870605,
+                  -1.8162667751312256
+                ],
+                "rotation": [
+                  0.0,
+                  0.987424373626709,
+                  0.0,
+                  0.15809200704097748
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  6.447569847106934,
+                  0.22399210929870605,
+                  -0.8084059357643127
+                ],
+                "rotation": [
+                  0.0,
+                  0.016126960515975952,
+                  0.0,
+                  0.9998699426651001
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  5.897282600402832,
+                  0.21256457269191742,
+                  -1.3275727033615112
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.693073034286499,
+                  -0.0,
+                  0.720867395401001
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "mL8ThkuaVTM.basis.glb_episode02_021_toy": [
+        {
+          "object_category": "021_toy",
+          "object_id": "021_toy_1023",
+          "position": [
+            0.7373300194740295,
+            0.6340283155441284,
+            0.6878327131271362
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  0.869977593421936,
+                  0.023992061614990234,
+                  0.2879376709461212
+                ],
+                "rotation": [
+                  0.0,
+                  0.9872045516967773,
+                  0.0,
+                  0.15945899486541748
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  0.3670499324798584,
+                  0.023992061614990234,
+                  1.0846525430679321
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.36665141582489014,
+                  -0.0,
+                  0.9303584098815918
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  0.4308757483959198,
+                  0.03260652720928192,
+                  0.27045270800590515
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.950278639793396,
+                  -0.0,
+                  0.3114009201526642
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "mL8ThkuaVTM.basis.glb_episode02_030_fork": [
+        {
+          "object_category": "030_fork",
+          "object_id": "030_fork_1029",
+          "position": [
+            5.48583984375,
+            0.8194331526756287,
+            1.7104566097259521
+          ],
+          "view_points": [
+            {
+              "agent_state": {
+                "position": [
+                  5.154500484466553,
+                  0.023992061614990234,
+                  1.2220512628555298
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.9559125304222107,
+                  -0.0,
+                  0.2936514914035797
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  4.987252235412598,
+                  0.023992061614990234,
+                  2.0380845069885254
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.4747842252254486,
+                  -0.0,
+                  0.8801022171974182
+                ]
+              }
+            },
+            {
+              "agent_state": {
+                "position": [
+                  5.154500484466553,
+                  0.023992061614990234,
+                  1.2220512628555298
+                ],
+                "rotation": [
+                  -0.0,
+                  -0.9559125304222107,
+                  -0.0,
+                  0.2936514914035797
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "metadata": {
+      "episode_summaries": [
+        {
+          "episode_index": 0,
+          "start_target_index": 0,
+          "end_target_index": 2
+        },
+        {
+          "episode_index": 1,
+          "start_target_index": 3,
+          "end_target_index": 5
+        },
+        {
+          "episode_index": 2,
+          "start_target_index": 6,
+          "end_target_index": 7
+        }
+      ],
+      "episode_start_agent_states": [
+        {
+          "episode_index": 0,
+          "agent_state": {
+            "position": [
+              0.911439836025238,
+              0.023992061614990234,
+              1.5061578750610352
+            ],
+            "rotation": [
+              -0.0,
+              -0.08462736755609512,
+              -0.0,
+              0.9964126944541931
+            ]
+          }
+        },
+        {
+          "episode_index": 1,
+          "agent_state": {
+            "position": [
+              2.990623950958252,
+              0.023992061614990234,
+              1.7074319124221802
+            ],
+            "rotation": [
+              -0.0,
+              -0.34048202633857727,
+              -0.0,
+              0.9402510523796082
+            ]
+          }
+        },
+        {
+          "episode_index": 2,
+          "agent_state": {
+            "position": [
+              5.7654314041137695,
+              0.023992061614990234,
+              0.834194540977478
+            ],
+            "rotation": [
+              -0.0,
+              -0.9720429182052612,
+              -0.0,
+              0.23480315506458282
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "episode_scene_configs": [
+    {
+      "stage": "after_episode",
+      "episode_index": 0,
+      "scene_config_path": "navigation_task_pipeline/episode_scene_configs/episode_00_scene_config.json"
+    },
+    {
+      "stage": "after_episode",
+      "episode_index": 1,
+      "scene_config_path": "navigation_task_pipeline/episode_scene_configs/episode_01_scene_config.json"
+    },
+    {
+      "stage": "after_episode",
+      "episode_index": 2,
+      "scene_config_path": "navigation_task_pipeline/episode_scene_configs/episode_02_scene_config.json"
+    }
+  ],
+  "episode_mid_object_states": [
+    {
+      "stage": "initial",
+      "episode_index": null,
+      "requested_count": 0,
+      "placed_count": 0,
+      "placement_succeeded": true,
+      "mid_objects": [
+        {
+          "object_id": 1,
+          "semantic_id": 5007,
+          "object_handle": "table",
+          "translation": [
+            0.5571730136871338,
+            0.3292137086391449,
+            0.5714242458343506
+          ],
+          "rotation": [
+            -0.0161148589104414,
+            0.0007843674393370748,
+            -0.0289322342723608,
+            0.9994511604309082
+          ],
+          "mid_uid": "mid_00",
+          "supported_objects": [
+            2,
+            3
+          ]
+        }
+      ],
+      "retry_count": 0
+    },
+    {
+      "stage": "cycle_mid_objects",
+      "episode_index": 0,
+      "requested_count": 1,
+      "placed_count": 1,
+      "placement_succeeded": true,
+      "mid_objects": [
+        {
+          "object_id": 1,
+          "semantic_id": 5007,
+          "object_handle": "table",
+          "translation": [
+            0.5571730136871338,
+            0.3292137086391449,
+            0.5714242458343506
+          ],
+          "rotation": [
+            -0.0161148589104414,
+            0.0007843674393370748,
+            -0.0289322342723608,
+            0.9994511604309082
+          ],
+          "mid_uid": "mid_00",
+          "supported_objects": [
+            2,
+            3
+          ]
+        }
+      ],
+      "retry_count": 0,
+      "cleared_previous_episode_mid_count": 0
+    },
+    {
+      "stage": "cycle_mid_objects",
+      "episode_index": 1,
+      "requested_count": 1,
+      "placed_count": 1,
+      "placement_succeeded": true,
+      "mid_objects": [
+        {
+          "object_id": 24,
+          "semantic_id": 5007,
+          "object_handle": "table",
+          "translation": [
+            4.843334674835205,
+            0.32395878434181213,
+            -0.6498217582702637
+          ],
+          "rotation": [
+            0.011424827389419079,
+            -0.008464548736810684,
+            0.024317950010299683,
+            0.9996031522750854
+          ],
+          "mid_uid": "mid_00",
+          "supported_objects": [
+            2,
+            3
+          ]
+        }
+      ],
+      "retry_count": 0,
+      "cleared_previous_episode_mid_count": 0
+    },
+    {
+      "stage": "cycle_mid_objects",
+      "episode_index": 2,
+      "requested_count": 1,
+      "placed_count": 1,
+      "placement_succeeded": true,
+      "mid_objects": [
+        {
+          "object_id": 1,
+          "semantic_id": 5007,
+          "object_handle": "table",
+          "translation": [
+            0.5487102270126343,
+            0.31684333086013794,
+            0.6426990032196045
+          ],
+          "rotation": [
+            -0.000982884201221168,
+            0.0005704220966435969,
+            -0.008837440051138401,
+            0.9999603033065796
+          ],
+          "mid_uid": "mid_00",
+          "supported_objects": [
+            2,
+            3
+          ]
+        }
+      ],
+      "retry_count": 0,
+      "cleared_previous_episode_mid_count": 0
+    }
+  ]
+}

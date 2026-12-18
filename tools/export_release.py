@@ -8,7 +8,9 @@ INCLUDE = ['README.md','LICENSE','THIRD_PARTY_NOTICES.md',
            'pyproject.toml','.gitignore','lisonav','agents','docs','tools',
            'LiSoNav-Eval/LICENSE','LiSoNav-Eval/assets/README.md',
            'LiSoNav-Eval/assets/ASSET_ATTRIBUTION.md',
-           'LiSoNav-Eval/lifelong_navigation_sequences']
+           'LiSoNav-Eval/lifelong_navigation_sequences',
+           'LiSoNav-Eval/changing_supporting_surfaces',
+           'LiSoNav-Eval/assets/movable_supports']
 
 def main():
     output = ROOT/'dist'
