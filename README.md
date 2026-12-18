@@ -1,6 +1,6 @@
 # LiSoNav-Benchmark
 
-This is the official repository for **Lifelong Small-object Navigation in Changing Object Layouts**.
+This is the official repository for **Lifelong Small-object Navigation in Changing Object Layouts**, accepted at **ICLR 2027**.
 
 LiSoNav-Benchmark is an independent benchmark for lifelong small-object navigation. It provides interfaces for loading tasks, interacting with a Habitat simulator, executing actions, and calculating metrics. A mock agent demonstrates how to connect another navigation method. The evaluation runner switches between object layouts and tasks in sequence and saves both per-task and aggregate results.
 
